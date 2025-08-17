@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+quickgraphs/__init__.py
+quickgraphs/eda.py
+quickgraphs/plots.py
+quickgraphs.egg-info/PKG-INFO
+quickgraphs.egg-info/SOURCES.txt
+quickgraphs.egg-info/dependency_links.txt
+quickgraphs.egg-info/requires.txt
+quickgraphs.egg-info/top_level.txt
+tests/test_quickgraphs.py
